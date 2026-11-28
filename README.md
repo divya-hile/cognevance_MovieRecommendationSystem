@@ -54,6 +54,7 @@ These are the results obtained during this project's evaluation run.
 Project Structure
 
 cognevance_MovieRecommendationSystem/
+
 │
 ├── dataset/
 │   ├── movies.csv
@@ -82,7 +83,7 @@ cognevance_MovieRecommendationSystem/
 4. Run the notebook cells in order.
 5. View the recommendation results and visualizations.
 
-Author
+Author -
 Divya Hile
 
 Conclusion
